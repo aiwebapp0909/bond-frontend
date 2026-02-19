@@ -1,0 +1,88 @@
+
+# Bond - Relationship-First Social Map App
+
+## Overview
+A modern, mobile-first frontend for Bond — a connection platform that helps people discover each other through proximity, shared interests, and real-world experiences. No swipes, no algorithms — just genuine human connection.
+
+---
+
+## Design System
+- **Color Palette**: Warm coral/pink (#E8506A) as primary accent, soft neutrals, cream backgrounds
+- **Typography**: Modern, friendly fonts with elegant headings
+- **Style**: Rounded corners, soft shadows, gentle gradients, lots of whitespace
+- **Icons**: Friendly, rounded line icons
+
+---
+
+## Core Screens
+
+### 1. Welcome & Onboarding Flow
+- **Welcome Screen**: "BOND" branding with warm hero image, "Connect Deeply" tagline, carousel of value props
+- **Registration**: Username, email, password with social login options (Facebook, Google, Apple)
+- **Profile Details**: Name, short bio, avatar upload with privacy mode option
+- **AI Photo Enhancement**: Option to upload selfies for AI-enhanced avatar
+- **Profile Verification**: Simple verification flow with avatar display
+- **Interests Selection**: Visual pill/chip selector for interests (Photography, Yoga, Traveling, Music, etc.)
+- **Availability Calendar**: "When would you like to go out?" — select available dates
+
+### 2. Main App Navigation
+- Bottom tab bar with: Home (Feed), Mic/Voice, Map Discovery, Search, Profile
+- Hamburger menu for settings and additional options
+
+### 3. Social Feed (Highlights)
+- Story-style circles at top showing active users
+- "Post here!" creation prompt
+- Instagram-like feed cards showing:
+  - User photo & location (e.g., "Tokyo, Japan")
+  - Image carousel support
+  - Comments count & interaction
+- Clean, scrollable timeline
+
+### 4. Map Discovery (Core Feature)
+- Interactive map showing nearby users as friendly avatars
+- Path/connection lines between compatible users
+- **"Add Users Nearby"** section with horizontal scroll of nearby people
+- **Reserved Moments**: Shows planned meetups (venue, address, time)
+- User cards showing name and shared interests
+
+### 5. AI Wingman/Connection Companion
+- **Proactive Nudges**: "You and Alex both love hiking — say hi!"
+- **Ice-breaker Suggestions**: "Need a conversation starter? Try this..."
+- **Gentle Encouragement**: "Someone nearby shares your interests — feeling brave?"
+- Appears as a friendly chat bubble or floating assistant
+- Always optional, private, and non-intrusive
+- Contextual support during meetups: games, questions, tips
+
+### 6. User Profile View
+- Avatar with verification badge
+- Interests displayed as colorful chips
+- "Propose a Moment" button (not "Ask on a date")
+- Shared interests highlighted
+- Availability display
+
+### 7. Connection Flow
+- **Propose a Moment**: Suggest meeting at a place/event
+- **Mutual Connection**: "You and [Name] are now Bonded 💞"
+- **Private Reflection**: "How Did It Feel?" — non-judgmental check-in
+
+---
+
+## Special UI Elements
+- **Privacy Mode Toggle**: Avatar-only mode for discretion
+- **Safety Resources**: Subtle access to support & guidance
+- **Warm Micro-interactions**: Heart animations, gentle transitions
+- **Empty States**: Encouraging messages when no one's nearby
+
+---
+
+## Technical Approach
+- React with TypeScript
+- React Router for navigation
+- Mock data for users, posts, and locations
+- Mobile-first responsive design
+- Smooth animations with Tailwind
+
+---
+
+## What You'll Get
+A complete, interactive frontend prototype that captures Bond's unique philosophy — ready for user testing, investor demos, or backend integration when you're ready.
